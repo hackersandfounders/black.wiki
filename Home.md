@@ -9,3 +9,9 @@ James Bryan Graves is a software engineer, computer scientist, lecturer, and com
 ![](http://miraclethings.nl/image/2015/10/12/arjan_speaking.jpg%28mediaclass-admin-media.4ccf874383db1d0618abdae6d62ad1a9d6a3c319%29.jpg)
 
 Arjan Scherpenisse is a software developer and entrepreneur. Holding both a Masters degree in Artificial Intelligence and a Bachelor of Design from the Rietveld Art Academy, he likes balancing technology and creativity. After working for different Amsterdam-based web agencies, Arjan founded his own company, MiracleThings. As an all-round software developer he loves being challenged and working with a broad range of technologies and platforms. His projects vary from interactive installations to native apps and from high volume  websites to complex backend systems. The projects he finds most fun are the ones involving a physical component: art installations, photo booths, RFID voting booths, ping-pong ball cannons, you name it!
+
+![](https://pbs.twimg.com/profile_images/1186280810/seeing_double.jpg)
+
+### Dave Sevenoaks
+
+Dave is the CEO and co-founder of Spaaza, a customer marketing platform that works with retailers like Men at Work, Sissy Boy, Quiksilver and Rituals. Dave hails from South Africa and has a background in social media, mobile and publishing. Prior to Spaaza he was Director of Product Management at GyPSii, now part of Chinese social network Sina Weibo, and started and ran the digital business of London Publisher Atalink, now part of the Ten Alps Group. Dave studied Information Systems at the University of Cape Town. Dave regularly speaks about technology and the future of retail, both at events around the world and occasionally just to himself.

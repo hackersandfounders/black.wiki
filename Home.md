@@ -21,4 +21,4 @@ Dave is the CEO and co-founder of Spaaza, a customer marketing platform that wor
 
 ![](https://pbs.twimg.com/profile_images/654671677343707136/dnMy8QH-_400x400.jpg)
 
-Thijs is the CTO and co-founder of AppSignal, a monitoring and analytics tool for web applications. He is an expert developer with real-world big data experience, the AppSignal platform processes over 10 terabyte of data per month. Before AppSignal he was co-founder and manager of 80beans, a boutique Ruby consultancy company. He has wide experience managing and advising development teams, teaching beginners to code and helping intermediate developers get to the next level.
+Thijs is the CTO and co-founder of AppSignal, a monitoring and analytics tool for web applications. He is an expert developer with real-world big data experience. The AppSignal platform processes over 10 terabyte of data per month. Before AppSignal he was co-founder and manager of 80beans, a boutique Ruby consultancy company. He has wide experience managing and advising development teams, teaching beginners to code and helping intermediate developers get to the next level.

@@ -13,6 +13,6 @@ Arjan Scherpenisse is a software developer and entrepreneur. Holding both a Mast
 
 ### Dave Sevenoaks
 
-![](https://pbs.twimg.com/profile_images/1186280810/seeing_double.jpg)
+![](http://www.spaaza.com/images/about-team-dave.jpg)
 
 Dave is the CEO and co-founder of Spaaza, a customer marketing platform that works with retailers like Men at Work, Sissy Boy, Quiksilver and Rituals. Dave hails from South Africa and has a background in social media, mobile and publishing. Prior to Spaaza he was Director of Product Management at GyPSii, now part of Chinese social network Sina Weibo, and started and ran the digital business of London Publisher Atalink, now part of the Ten Alps Group. Dave studied Information Systems at the University of Cape Town. He regularly speaks about technology and the future of retail, both at events around the world and occasionally just to himself.

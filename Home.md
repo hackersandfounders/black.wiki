@@ -1,7 +1,7 @@
 ### James Bryan Graves
 
 ![](http://events.pitch.rs/wp-content/uploads/2013/05/MG_8430.jpg)
-James Bryan Graves is a software engineer, computer scientist, lecturer, and community organizer. James moved to the Netherlands in 2009 from the United States of America. He founded Hackers & Founders Amsterdam in 2011, a 3000+ member community of entrepreneurs and programmers. Hackers & Founders opened a non-profit community organized co-working space on the Herengracht in Amsterdam in 2014. The co-working space houses 85+ people. James founded Hackers & Founders BLACK in 2015.  James is also working on a web literacy program called Curious Monkeys for children aged 9-12. James also co-founded Hackers & Designers 2013. www.jamesbryangraves.com, @_jbg
+James Bryan Graves is a software engineer, computer scientist, lecturer, and community organizer. James moved to the Netherlands in 2009 from the United States of America. He founded Hackers & Founders Amsterdam in 2011, a 3000+ member community of entrepreneurs and programmers. Hackers & Founders opened a non-profit community organized co-working space on the Herengracht in Amsterdam in 2014. The co-working space houses 85+ people. James founded Hackers & Founders BLACK in 2015.  James is also working on a web literacy program called Curious Monkeys for children aged 9-12. James also co-founded Hackers & Designers in 2013. www.jamesbryangraves.com, @_jbg
 
 
 ### Arjan Scherpenisse

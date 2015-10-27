@@ -40,3 +40,9 @@ Klasien is a user experience designer and curator at Lava Lab.  Her work focuses
 ![](https://media.licdn.com/media/p/3/000/005/153/2abda95.jpg)
 
 Sam is the co-founder and CTO at Spaaza who is powering the future of shopping.  He is a highly enthusiastic and creative technology evangelist, connector and entrepreneur with extensive technical, product, and business experience from coming up with ideas, developing their technology, planning their implementation all the way through to putting them into practice and making sure customers are never left unsatisfied.
+
+## Devin Bayer
+
+<img src="https://t-0.be/pics/park.jpg" width="200" align="left">
+
+Devin is an independent researcher focused on finding better ways to build computing systems. His background is as a generalist who has spent the last 14 years navigating between diverse projects in software, networking and systems engineering, learning tools as they are needed. Some projects were in the areas of telecoms, core DNS infrastructure (K-root), data processing for huge particle accelerators, mobile and web apps, devops, big data analysis (200 node clusters) and even Windows network administration.

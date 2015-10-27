@@ -28,3 +28,15 @@ Thijs is the CTO and co-founder of AppSignal, a monitoring and analytics tool fo
 ![](https://media.licdn.com/media/p/3/005/035/398/167e290.jpg)
 
 Joris is an analytical, hands-on, pragmatic entrepreneur with a background in business (MBA) and 18+ years of software engineering and user-interface design experience. Joris has founded 3 meta-search businesses and has created and scaled software products that reach very large internet audiences. Joris organizes the Hackers & Founders co-working space together with James Bryan Graves on the Herengracht in Amsterdam in 2014. He is currently using big data to help smart sales teams build predictable, scalable sales pipelines.
+
+## Klasien van de Zandschulp
+
+![](https://media.licdn.com/media/p/4/005/054/1bb/089eb4a.jpg)
+
+Klasien is a user experience designer and curator at Lava Lab.  Her work focuses on mobile technologies such as augmented reality (AR) and locative media. She has vast experience with many projects and products including the first virtual festival ‘Zo niet, dan toch’, the location based audio platform HearUsHere, and gamified silent disco platform DuoDisco.
+
+## Sam Critchley
+
+![](https://media.licdn.com/media/p/3/000/005/153/2abda95.jpg)
+
+Sam is the co-founder and CTO at Spaaza who is powering the future of shopping.  He is a highly enthusiastic and and creative technology evangelist, connector and entrepreneur with extensive technical, product, and business experience from coming up with ideas, developing their technology, planning their implementation all the way through to putting them into practice and making sure customers are never left unsatisfied.

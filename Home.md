@@ -39,4 +39,4 @@ Klasien is a user experience designer and curator at Lava Lab.  Her work focuses
 
 ![](https://media.licdn.com/media/p/3/000/005/153/2abda95.jpg)
 
-Sam is the co-founder and CTO at Spaaza who is powering the future of shopping.  He is a highly enthusiastic and and creative technology evangelist, connector and entrepreneur with extensive technical, product, and business experience from coming up with ideas, developing their technology, planning their implementation all the way through to putting them into practice and making sure customers are never left unsatisfied.
+Sam is the co-founder and CTO at Spaaza who is powering the future of shopping.  He is a highly enthusiastic and creative technology evangelist, connector and entrepreneur with extensive technical, product, and business experience from coming up with ideas, developing their technology, planning their implementation all the way through to putting them into practice and making sure customers are never left unsatisfied.

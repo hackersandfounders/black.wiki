@@ -22,3 +22,9 @@ Dave is the CEO and co-founder of Spaaza, a customer marketing platform that wor
 ![](https://pbs.twimg.com/profile_images/654671677343707136/dnMy8QH-_400x400.jpg)
 
 Thijs is the CTO and co-founder of AppSignal, a monitoring and analytics tool for web applications. He is an expert developer with real-world big data experience. The AppSignal platform processes over 10 terabyte of data per month. Before starting AppSignal he was co-founder and manager of 80beans, a boutique Ruby consultancy company. He has wide experience managing and advising development teams, teaching beginners to code and helping intermediate developers get to the next level.
+
+## Joris Machielse
+
+![](https://media.licdn.com/media/p/3/005/035/398/167e290.jpg)
+
+Joris is an analytical, hands-on, pragmatic entrepreneur with a background in business (MBA) and 18+ years of software engineering and user-interface design experience. Joris has founded 3 meta-search businesses and has created and scaled software products that reach very large internet audiences.  He is currently using big data to help smart sales teams build predictable, scalable sales pipelines.

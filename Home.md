@@ -33,7 +33,7 @@ Joris is an analytical, hands-on, pragmatic entrepreneur with a background in bu
 
 ![](https://media.licdn.com/media/p/4/005/054/1bb/089eb4a.jpg)
 
-Klasien is a user experience designer and curator at Lava Lab.  Her work focuses on mobile technologies such as augmented reality (AR) and locative media. She has vast experience with many projects and products including the first virtual festival ‘Zo niet, dan toch’, the location based audio platform HearUsHere, and gamified silent disco platform DuoDisco.
+Klasien is a user experience designer and researcher focusing on mobile technologies such as augmented reality and locative media. She worked for startups like Layar (Blippar), PRSS, Toogethr and design & technology labs like Mediamatic Lab and, currently, Lava Lab. She has vast experience in initiating and founding projects and products including the first virtual festival ‘Zo niet, dan toch’, the location based audio platform HearUsHere, and gamified silent disco platform DuoDisco.
 
 ## Sam Critchley
 

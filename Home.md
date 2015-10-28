@@ -43,6 +43,6 @@ Sam is the co-founder and CTO at Spaaza who is powering the future of shopping. 
 
 ## Devin Bayer
 
-<img src="https://t-0.be/pics/park.jpg" width="200" align="left">
+![](https://t-0.be/pics/park.jpg)
 
 Devin is an independent researcher focused on finding better ways to build computing systems. His background is as a generalist who has spent the last 14 years navigating between diverse projects in software, networking and systems engineering, learning tools as they are needed. Some projects were in the areas of telecoms, core DNS infrastructure (K-root), data processing for huge particle accelerators, mobile and web apps, devops, big data analysis (200 node clusters) and even Windows network administration.

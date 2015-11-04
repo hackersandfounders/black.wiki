@@ -46,3 +46,9 @@ Sam is the co-founder and CTO at Spaaza who is powering the future of shopping. 
 ![](https://t-0.be/pics/park.jpg)
 
 Devin is an independent researcher focused on finding better ways to build computing systems. His background is as a generalist who has spent the last 14 years navigating between diverse projects in software, networking and systems engineering, learning tools as they are needed. Some projects were in the areas of telecoms, core DNS infrastructure (K-root), data processing for huge particle accelerators, mobile and web apps, devops, big data analysis (200 node clusters) and even Windows network administration.
+
+## Pim Stuurman
+
+![](https://media.licdn.com/media/p/1/005/064/349/2a8ebe8.jpg)
+
+Pim Stuurman is the co-founder of [TweetBeam](www.tweetbeam.com), a social media visualization for events used by over 1000 events since launch in 2012. With a BSc in Applied Mathematics, Pim applies his analytical skills and entrepreneurial spirit to business growth, both in new opportunities and TweetBeam's existing services. He was listed as one of the Sprout "25 under 25" (most promising Dutch entrepreneurs under 25) in 2014 and nominated for a LOEY Starter Award (best online entrepreneur) in 2015.

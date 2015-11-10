@@ -63,7 +63,7 @@ Bas now assists companies in promoting their innovative services and products to
 
 ![](http://www.hallomichiel.nl/images/michiel-800wide.png)
 
-In the recent years Michiel has set up two companies, Overstappen.nl (compare platform, 25 FTE) which got funded in 2013 and halloroos.nl (digital contract assistent) in 2014. For both platforms are mission was to help consumers makes the most of their money by getting them the best deals on their fixed costs like energy, insurance and telecom. Before these two companies Michiel has has always worked on the crossroads of product management and business development with companies transforming old business online. 
+In the recent years Michiel has set up two companies, Overstappen.nl (compare platform, 25 FTE) which got funded in 2013 and halloroos.nl (digital contract assistent) in 2014. For both platforms our mission was to help consumers makes the most of their money by getting them the best deals on their fixed costs like energy, insurance and telecom. Before these two companies Michiel has has always worked on the crossroads of product management and business development with companies transforming old business online. 
 
 Michiel has done digital projects for R&D Media, building their online channel, Cordares (now APG) woking on a SAAS platform for the Dutch construction industry, at the digital department Universal Music on their B2C, B2B platforms and campaigns, Capgemini Telecom Consulting and PwC Tax. Michiel has a background in Business (MSc) specialising in Innovation Management from the Rotterdam School of Management (Erasmus University Rotterdam). 
 

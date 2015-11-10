@@ -67,6 +67,13 @@ In the recent years Michiel has set up two companies, Overstappen.nl (compare pl
 
 Michiel has done digital projects for R&D Media, building their online channel, Cordares (now APG) woking on a SAAS platform for the Dutch construction industry, at the digital department Universal Music on their B2C, B2B platforms and campaigns, Capgemini Telecom Consulting and PwC Tax. Michiel has a background in Business (MSc) specialising in Innovation Management from the Rotterdam School of Management (Erasmus University Rotterdam). 
 
+## René Weteling 
+![](https://scontent.xx.fbcdn.net/hphotos-xla1/v/t1.0-9/11986561_10153048464062021_1440580968007778432_n.jpg?oh=21ce4916fa89688e852aea5980de1889&oe=56B4D88D)
 
+So a little about me, well im a 90’s kid born in 86′ built my first computer in 98′, locked my science teacher out of his own network in 2000, created a serial connection for my graphic calculator to store cheat texts etc. As you can imagine there wasn’t allot of doubt about my future career. So i finished middle-school, went to the “Hogeschool” of Rotterdam where i got my bachelor of science BSc in Information Technologies.
+
+From that day on, i was into computers working for various company's collected allot of knowledge and skills, until i didn't feel at home any more at a company and started freelancing. Best decision of my life (so far). Now i develop Rails apps, React apps working on both mobile, tablet and desktop machines. 
+
+Last cool side project is a tablet on the wall, with a little app, to keep track of all the consumptions made at the office. (a paper list just didn't do anymore)
 
 

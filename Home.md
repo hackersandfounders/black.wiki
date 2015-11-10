@@ -74,6 +74,8 @@ So a little about me, well im a 90’s kid born in 86′ built my first computer
 
 From that day on, i was into computers working for various company's collected allot of knowledge and skills, until i didn't feel at home any more at a company and started freelancing. Best decision of my life (so far). Now i develop Rails apps, React apps working on both mobile, tablet and desktop machines. 
 
-Last cool side project is a tablet on the wall, with a little app, to keep track of all the consumptions made at the office. (a paper list just didn't do anymore)
+> Last cool side project is a tablet on the wall, with a little app, to keep track of all the consumptions made at the office (a paper list just didn't do anymore). 
+
+More about me? [www.weteling.com](http://www.weteling.com)
 
 

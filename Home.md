@@ -57,7 +57,7 @@ Pim Stuurman is the co-founder of [TweetBeam](www.tweetbeam.com), a social media
 ![](http://www.irealize.nl/wp-content/uploads/Portretfoto.jpg)
 After obtaining a Master degree in communication science at the University of Amsterdam, Bas van Essen started his career as a business/innovation trends reporter, consecutively serving NU.nl, Sprout, De Financiële Telegraaf, het Financieele Dagblad, Computerworld and CIO.nl. Bas reported 7 years about emerging startups in Europe and the US, the app economy, augmented reality, social networking, 3D printing, touch sensitive devices, the internet-of-things, big data and machine learning. He interviewed industry leaders like the founders of Airbnb and Yammer. 
 
-Bas now assists companies in promoting their innovative services and products to a wide audience. Furthermore, he provides market scans to companies planning to enter the Dutch market. Currently he's following an MBA Big Data & Business Analytics at the University of Amsterdam, existing of courses like econometrics, accounting, machine learning, quantitative marketing, law & ethics for big data, big data strategy & implementation, marketing strategy and data visualisation.
+Bas now assists companies in promoting their innovative services and products to a wide audience. Furthermore, he provides market scans to companies planning to enter a new industry. Currently he's following an MBA Big Data & Business Analytics at the University of Amsterdam, existing of courses like econometrics, accounting, machine learning, quantitative marketing, law & ethics for big data, big data strategy & implementation, marketing strategy and data visualisation.
 
 ## Michiel Alkemade
 
